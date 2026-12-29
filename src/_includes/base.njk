@@ -9,7 +9,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{{ title }}{% if not home %} | Minus{% endif %}</title>
 <meta name="description" content="{{ description }}">
-{% if noindex %}<meta name="robots" content="noindex">{% else %}<link rel="canonical" href="{{ url }}">{% endif %}
+{% if noindex %}<meta name="robots" content="noindex">{% else %}<meta name="robots" content="max-image-preview:large">
+<link rel="canonical" href="{{ url }}">{% endif %}
 <meta property="og:site_name" content="Minus">
 <meta property="og:title" content="{{ title }}">
 <meta property="og:description" content="{{ shareDescription or description }}">
@@ -29,7 +30,7 @@
 <body>
 <header class="wrap">
   <a class="logo" href="{{ top }}"><i></i>Minus</a>
-  <nav aria-label="Main"><a href="{{ here }}#keys">Keys</a><a href="{{ here }}#storage">Where mail lives</a><a href="{{ here }}#today">What works</a></nav>
+  <nav aria-label="Main"><a href="{{ here }}#keys">Keys</a><a href="{{ here }}#storage">Where mail is stored</a><a href="{{ here }}#today">What works</a></nav>
 </header>
 
 {{ content | safe }}

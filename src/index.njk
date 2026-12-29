@@ -1,18 +1,31 @@
 ---
 layout: base.njk
-title: "Minus: a keyboard-first mail app for Gmail"
+title: "Minus: keyboard-first mail app for Gmail on iPhone, iPad and Mac"
 description: Minus is a mail app for Gmail on iPhone, iPad and Mac. Archive, snooze, label and reply with single keys or swipes, and choose where your mail is stored.
 shareDescription: Archive, snooze, label and reply with single keys or swipes, on iPhone, iPad and Mac.
 scripts: [demo.js]
 structured:
   "@context": https://schema.org
-  "@type": SoftwareApplication
-  name: Minus
-  url: https://minus.email/
-  image: https://minus.email/og.png
-  applicationCategory: CommunicationApplication
-  operatingSystem: iOS, iPadOS, macOS
-  description: A keyboard-first mail app for Gmail on iPhone, iPad and Mac.
+  "@graph":
+    - "@type": WebSite
+      "@id": https://minus.email/#site
+      name: Minus
+      url: https://minus.email/
+      inLanguage: en
+    - "@type": SoftwareApplication
+      name: Minus
+      url: https://minus.email/
+      image: https://minus.email/og.png
+      screenshot:
+        - https://minus.email/shots/mac-thread.webp
+        - https://minus.email/shots/mac-day.webp
+        - https://minus.email/shots/iphone-inbox.webp
+        - https://minus.email/shots/iphone-archive.webp
+        - https://minus.email/shots/iphone-snooze.webp
+        - https://minus.email/shots/iphone-calendar.webp
+      applicationCategory: CommunicationApplication
+      operatingSystem: iOS, iPadOS, macOS
+      description: A keyboard-first mail app for Gmail on iPhone, iPad and Mac.
 ---
 <main id="top">
 <section class="hero wrap">
@@ -41,9 +54,13 @@ structured:
 </section>
 
 <section class="wrap" id="keys">
-  <h2>One key for each thing you do</h2>
-  <p class="lead">The same keys work on the Mac, on an iPad, and on an iPhone with a keyboard. They act on the message you are on, or on every message you have selected.</p>
-  <ul class="board" id="board"></ul>
+  <h2>Keyboard shortcuts on Mac, iPad and iPhone</h2>
+  <p class="lead">Each action has one key. The keys are the same on a Mac, and on an iPad or iPhone with a keyboard. They act on the message you are on, or on every message you have selected.</p>
+  <ul class="board">
+    {%- for k in board %}
+    <li class="{{ k.indent }}{{ " use" if k.use }}"{% if not k.use %} aria-hidden="true"{% endif %}><b>{{ k.key }}</b>{% if k.use %}<span>{{ k.use }}</span>{% endif %}</li>
+    {%- endfor %}
+  </ul>
   <ul class="more">
     <li><kbd>Return</kbd>Open the message</li>
     <li><kbd>Esc</kbd>Step back</li>
@@ -56,7 +73,7 @@ structured:
 
 <section class="wrap" id="mac">
   <h2>On the Mac, messages open beside the list</h2>
-  <p class="lead">The window is as narrow as your list until you open a message. Close it with Escape and the window gets narrow again.</p>
+  <p class="lead">With no message open, the window is only as wide as the list. Press Escape to close a message and go back to that.</p>
   <div class="windows">
     <figure><img src="shots/mac-thread.webp" width="1097" height="856" loading="lazy" alt="Minus on the Mac: All Inboxes on the left, and the thread Launch plan: final review open on the right with a reply box under it."><figcaption>The list and an open thread. Reply, snooze, archive and star are under the message.</figcaption></figure>
     <figure><img src="shots/mac-day.webp" width="458" height="858" loading="lazy" alt="The calendar’s day view on the Mac, with three events on Tuesday, December 29."><figcaption>The calendar, one day at a time.</figcaption></figure>
@@ -64,7 +81,7 @@ structured:
 </section>
 
 <section class="wrap" id="phone">
-  <h2>On a phone, you swipe</h2>
+  <h2>On iPhone, swipe to archive or snooze</h2>
   <p class="lead">Hold a message to start selecting, then slide over the others to add them.</p>
   <div class="shots" tabindex="0" role="group" aria-label="Screenshots of Minus on iPhone">
     <figure><img src="shots/iphone-inbox.webp" width="756" height="1263" loading="lazy" alt="The All Inboxes list on iPhone, with mail from two accounts. A line in each account’s colour runs down the right edge."><figcaption>Two accounts in one list, each with its own colour down the side.</figcaption></figure>
@@ -76,7 +93,7 @@ structured:
 
 <section class="blue" id="storage">
   <div class="wrap">
-    <h2>You choose where your mail lives</h2>
+    <h2>Choose where your Gmail messages are stored</h2>
     <p class="lead">Each account has its own setting. To change it, sign out of that account and sign in again.</p>
     <div class="homes">
       <article>
@@ -127,7 +144,7 @@ structured:
       <div><dt>Writing</dt><dd>Bold, links, lists and quotes look the way they will arrive. Drafts are saved in Gmail, and each address has its own signature.</dd></div>
       <div><dt>Unsubscribe</dt><dd>Leave a mailing list from the menu of the message.</dd></div>
       <div><dt>Calendar</dt><dd>Your Google Calendar by day, week or month. Add events and answer invitations.</dd></div>
-      <div><dt>On the Mac</dt><dd>A narrow window with your list, and messages that open beside it. Minus can sit in the Dock, the menu bar or both.</dd></div>
+      <div><dt>On the Mac</dt><dd>Minus can sit in the Dock, the menu bar or both.</dd></div>
       <div><dt>An empty inbox</dt><dd>Shows a photo, with a new one each week.</dd></div>
     </dl>
     <aside>

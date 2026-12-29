@@ -224,8 +224,4 @@ rows.addEventListener('click', e => { const row = e.target.closest('.row'); if (
 
 narrow.addEventListener('change', () => { open = !narrow.matches && inbox.length > 0; replying = false; draw(); drawPane(); });
 start();
-
-const use = { u: 'Read or unread', r: 'Reply', e: 'Archive', s: 'Star', h: 'Snooze', j: 'Next', k: 'Previous', l: 'Label', x: 'Select', c: 'New message', '/': 'Search' };
-$('board').innerHTML = ['qwertyuiop', 'asdfghjkl', 'zxcvbnm,/'].map((line, n) => [...line].map((k, i) =>
-  `<li class="${i ? '' : ['', 'a', 'z'][n]}${use[k] ? ' use"' : '" aria-hidden="true"'}><b>${k.toUpperCase()}</b>${use[k] ? `<span>${use[k]}</span>` : ''}</li>`).join('')).join('');
 }
