@@ -28,7 +28,7 @@
 <link rel="icon" href="{{ root }}icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="{{ root }}touch-icon.png">
 <link rel="preload" href="{{ root }}fonts/figtree.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="{{ root }}style.css">
+<link rel="stylesheet" href="{{ root }}{{ "style.css" | fresh }}">
 </head>
 <body>
 <header class="wrap">
@@ -40,7 +40,7 @@
 <footer>
   <div class="wrap"><a class="logo" href="{{ top }}"><i></i>Minus</a><p>From the maker of the apps at <a href="https://hjkl.io">hjkl.io</a>.</p></div>
 </footer>
-{% for file in scripts %}<script src="{{ root }}{{ file }}"></script>
+{% for file in scripts %}<script src="{{ root }}{{ file | fresh }}"></script>
 {% endfor %}
 </body>
 </html>
