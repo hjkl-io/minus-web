@@ -1,0 +1,144 @@
+---
+layout: base.njk
+title: "Minus: a keyboard-first mail app for Gmail"
+description: Minus is a mail app for Gmail on iPhone, iPad and Mac. Archive, snooze, label and reply with single keys or swipes, and choose where your mail is stored.
+shareDescription: Archive, snooze, label and reply with single keys or swipes, on iPhone, iPad and Mac.
+scripts: [demo.js]
+structured:
+  "@context": https://schema.org
+  "@type": SoftwareApplication
+  name: Minus
+  url: https://minus.email/
+  image: https://minus.email/og.png
+  applicationCategory: CommunicationApplication
+  operatingSystem: iOS, iPadOS, macOS
+  description: A keyboard-first mail app for Gmail on iPhone, iPad and Mac.
+---
+<main id="top">
+<section class="hero wrap">
+  <h1>A mail app for getting to an empty inbox</h1>
+  <div>
+    <p>Minus is a mail app for Gmail on iPhone, iPad and Mac. You archive, snooze, label and reply with single keys or swipes, and all your accounts can be in one list.</p>
+    <!-- Store links. Once Minus is out, replace .soon with Apple's official badges, linked to the two store pages. -->
+    <div class="get">
+      <p class="soon"><svg viewBox="0 0 74 32" aria-hidden="true"><rect x="1" y="7" width="12" height="22" rx="3"/><rect x="19" y="3" width="19" height="26" rx="3"/><rect x="46" y="8" width="24" height="17" rx="2.5"/><path d="M43 29h30"/></svg>Coming soon to the App&nbsp;Store and Mac&nbsp;App&nbsp;Store</p>
+      <p><a class="go" href="{{ beta.link }}">Request beta access</a><span>or write to <a href="{{ beta.link }}">{{ beta.address }}</a></span></p>
+      <p class="ask">Send two addresses: the email of your Apple Account, so we can invite you on TestFlight, and the Gmail address you’ll use in Minus, so we can let it sign in. Never send a password.</p>
+    </div>
+  </div>
+</section>
+
+<section class="try wrap" aria-label="Try it">
+  <div class="count"><i id="bar"></i><b id="left" aria-live="polite">8 in the inbox</b></div>
+  <div class="demo" id="demo" tabindex="0" role="group" aria-label="Sample inbox. J and K move, E archives, H snoozes, R replies.">
+    <div class="list"><p class="box">All Inboxes</p><div id="rows"></div></div>
+    <article id="pane"></article>
+    <div id="menu" hidden></div>
+    <div id="pill" role="status"></div>
+  </div>
+  <div class="try-keys" id="pad"></div>
+  <p class="note"><span class="has-keys">Press the keys, or click them.</span><span class="has-touch">Swipe a message left to archive it, or right to snooze it.</span> This is an imitation of the app for this page, with the app’s own sample mail. The line down the side shows the account. <button id="again" type="button">Start over</button></p>
+</section>
+
+<section class="wrap" id="keys">
+  <h2>One key for each thing you do</h2>
+  <p class="lead">The same keys work on the Mac, on an iPad, and on an iPhone with a keyboard. They act on the message you are on, or on every message you have selected.</p>
+  <ul class="board" id="board"></ul>
+  <ul class="more">
+    <li><kbd>Return</kbd>Open the message</li>
+    <li><kbd>Esc</kbd>Step back</li>
+    <li><kbd>↑</kbd><kbd>↓</kbd>Move, as J and K do</li>
+    <li><kbd>⌘ 1</kbd><kbd>⌘ 2</kbd>Go to that account</li>
+    <li><kbd>⌘ 0</kbd>Every inbox in one list</li>
+    <li><kbd>⌘ Return</kbd>Send</li>
+  </ul>
+</section>
+
+<section class="wrap" id="mac">
+  <h2>On the Mac, messages open beside the list</h2>
+  <p class="lead">The window is as narrow as your list until you open a message. Close it with Escape and the window gets narrow again.</p>
+  <div class="windows">
+    <figure><img src="shots/mac-thread.webp" width="1097" height="856" loading="lazy" alt="Minus on the Mac: All Inboxes on the left, and the thread Launch plan: final review open on the right with a reply box under it."><figcaption>The list and an open thread. Reply, snooze, archive and star are under the message.</figcaption></figure>
+    <figure><img src="shots/mac-day.webp" width="458" height="858" loading="lazy" alt="The calendar’s day view on the Mac, with three events on Tuesday, December 29."><figcaption>The calendar, one day at a time.</figcaption></figure>
+  </div>
+</section>
+
+<section class="wrap" id="phone">
+  <h2>On a phone, you swipe</h2>
+  <p class="lead">Hold a message to start selecting, then slide over the others to add them.</p>
+  <div class="shots" tabindex="0" role="group" aria-label="Screenshots of Minus on iPhone">
+    <figure><img src="shots/iphone-inbox.webp" width="756" height="1263" loading="lazy" alt="The All Inboxes list on iPhone, with mail from two accounts. A line in each account’s colour runs down the right edge."><figcaption>Two accounts in one list, each with its own colour down the side.</figcaption></figure>
+    <figure><img src="shots/iphone-archive.webp" width="756" height="1263" loading="lazy" alt="The top message in the list pulled to the left, with a blue archive button behind it."><figcaption>Swipe left to archive.</figcaption></figure>
+    <figure><img src="shots/iphone-snooze.webp" width="756" height="1263" loading="lazy" alt="The Snooze until sheet, with In 3 hours, Tomorrow morning, Saturday morning, Monday morning and a date and time to choose."><figcaption>Swipe right to snooze, for a few hours or until a time you pick.</figcaption></figure>
+    <figure><img src="shots/iphone-calendar.webp" width="756" height="1263" loading="lazy" alt="The calendar’s month view for December 2026, with the day’s three events listed below it."><figcaption>Your Google Calendar is in the app too.</figcaption></figure>
+  </div>
+</section>
+
+<section class="blue" id="storage">
+  <div class="wrap">
+    <h2>You choose where your mail lives</h2>
+    <p class="lead">Each account has its own setting. To change it, sign out of that account and sign in again.</p>
+    <div class="homes">
+      <article>
+        <p class="path"><span>Gmail</span><i></i><span class="on">Your device</span></p>
+        <h3>On your device</h3>
+        <p>Minus talks to Gmail itself, and your mail and sign-in stay on the iPhone, iPad or Mac.</p>
+        <dl>
+          <dt>New mail alerts</dt><dd>Can be late, because Apple’s system decides when to wake the app</dd>
+          <dt>Scheduled messages and snoozes</dt><dd>Happen when you next open the app on that device</dd>
+          <dt>What you have to do</dt><dd>Sign in</dd>
+        </dl>
+      </article>
+      <article>
+        <p class="path"><span>Gmail</span><i></i><span class="on">Your server</span><i></i><span>Your devices</span></p>
+        <h3>On your own server</h3>
+        <p>You run the sync server. It encrypts the text of your mail with a key that only you have.</p>
+        <dl>
+          <dt>New mail alerts</dt><dd>Within about a minute, or at once if you set up Gmail’s push service</dd>
+          <dt>Scheduled messages and snoozes</dt><dd>On time, even with your devices off</dd>
+          <dt>What you have to do</dt><dd>Host it with Docker, on a domain and a Google Cloud project of your own</dd>
+        </dl>
+      </article>
+      <article>
+        <p class="path"><span>Gmail</span><i></i><span class="on">Minus Sync</span><i></i><span>Your devices</span></p>
+        <h3>On Minus Sync</h3>
+        <p>We run the same server for you. It encrypts the text of your mail too, but here we hold the key.</p>
+        <dl>
+          <dt>New mail alerts</dt><dd>At once</dd>
+          <dt>Scheduled messages and snoozes</dt><dd>On time, even with your devices off</dd>
+          <dt>What you have to do</dt><dd>Sign in</dd>
+        </dl>
+      </article>
+    </div>
+    <div class="fine">
+      <p><b>What a server encrypts.</b> Message text, files waiting to be sent and your Google sign-in. Subjects, names, addresses, dates, attachment names and the short preview line are not encrypted. Attachments you receive stay in Gmail and are fetched when you open them.</p>
+      <p><b>How alerts reach you.</b> They pass through a small relay that we run, because Apple only accepts them from an app’s publisher. The relay never has your mail. An alert from a server is sealed so that only your device can read it.</p>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" id="today">
+  <h2>What works today</h2>
+  <div class="works">
+    <dl>
+      <div><dt>Several accounts</dt><dd>Each has a name and a colour. See one inbox at a time or all of them together, and search across every account.</dd></div>
+      <div><dt>Undo</dt><dd>A sent message waits five seconds, so you can take it back. You can undo an archive or a snooze too.</dd></div>
+      <div><dt>Send later</dt><dd>Pick a time. The message stays in a list where you can cancel it until then.</dd></div>
+      <div><dt>Writing</dt><dd>Bold, links, lists and quotes look the way they will arrive. Drafts are saved in Gmail, and each address has its own signature.</dd></div>
+      <div><dt>Unsubscribe</dt><dd>Leave a mailing list from the menu of the message.</dd></div>
+      <div><dt>Calendar</dt><dd>Your Google Calendar by day, week or month. Add events and answer invitations.</dd></div>
+      <div><dt>On the Mac</dt><dd>A narrow window with your list, and messages that open beside it. Minus can sit in the Dock, the menu bar or both.</dd></div>
+      <div><dt>An empty inbox</dt><dd>Shows a photo, with a new one each week.</dd></div>
+    </dl>
+    <aside>
+      <h3>Not there yet</h3>
+      <ul>
+        <li><b>Other mail services.</b> Minus only works with Gmail. Yahoo and Outlook are planned.</li>
+        <li><b>Source code.</b> Minus will be free and open source, but the code isn’t public yet. The server you can run yourself comes with it.</li>
+        <li><b>A public download.</b> Minus is coming to the App Store and Mac App Store. For now, the only builds are test versions on TestFlight.</li>
+      </ul>
+    </aside>
+  </div>
+</section>
+</main>
+
