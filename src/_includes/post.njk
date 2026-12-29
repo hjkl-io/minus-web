@@ -1,0 +1,11 @@
+---
+layout: base.njk
+---
+<main id="top" class="wrap page">
+<article>
+<p class="date"><time datetime="{{ page.date | isoDay }}">{{ page.date | day }}</time>{% if draft %}, draft{% endif %}</p>
+<h1>{{ title }}</h1>
+{{ content | safe }}
+</article>
+<p class="feed"><a href="./">All posts</a></p>
+</main>

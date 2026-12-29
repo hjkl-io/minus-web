@@ -1,0 +1,21 @@
+---
+title: Blog
+description: News about Minus, the keyboard-first mail app for Gmail. What changed in the iPhone, iPad and Mac app, and in the sync server.
+root: ../
+permalink: blog/index.html
+# One page with every post. With no posts there is no page.
+pagination:
+  data: collections.posts
+  size: 10000
+  alias: posts
+layout: base.njk
+---
+<main id="top" class="wrap page">
+<h1>Blog</h1>
+<ol class="posts">
+{%- for post in posts %}
+  <li><time datetime="{{ post.date | isoDay }}">{{ post.date | day }}{% if post.data.draft %}<br>Draft{% endif %}</time><div><h2><a href="{{ post.fileSlug }}">{{ post.data.title }}</a></h2><p>{{ post.data.description }}</p></div></li>
+{%- endfor %}
+</ol>
+<p class="feed"><a href="../feed.xml">Follow with RSS</a></p>
+</main>

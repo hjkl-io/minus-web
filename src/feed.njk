@@ -1,0 +1,27 @@
+---
+layout: null
+permalink: feed.xml
+eleventyExcludeFromCollections: true
+pagination:
+  data: collections.posts
+  size: 10000
+  alias: posts
+---
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Minus updates</title>
+  <id>https://minus.email/blog/</id>
+  <link href="https://minus.email/blog/"/>
+  <link rel="self" href="https://minus.email/feed.xml"/>
+  <author><name>Minus</name></author>
+  <updated>{{ posts[0].date | isoDay }}T00:00:00Z</updated>
+{%- for post in posts %}
+  <entry>
+    <title>{{ post.data.title }}</title>
+    <id>{{ post.url | publicUrl }}</id>
+    <link href="{{ post.url | publicUrl }}"/>
+    <updated>{{ post.date | isoDay }}T00:00:00Z</updated>
+    <summary>{{ post.data.description }}</summary>
+  </entry>
+{%- endfor %}
+</feed>
