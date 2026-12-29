@@ -135,3 +135,4 @@ footer{border-top:1px solid var(--line);padding-block:30px}footer .wrap{display:
 .page .posts p{margin:0;color:var(--soft)}.posts time,.page .date{color:var(--soft);font-size:16px}
 .page .date{margin-bottom:10px}.page .feed{margin:40px 0 0}
 @media(max-width:560px){.posts li{grid-template-columns:1fr}}
+.page table{width:100%;border-collapse:collapse;margin-bottom:16px;font-size:16px}.page th,.page td{text-align:left;vertical-align:top;padding:10px 12px 10px 0;border-top:1px solid var(--line)}.page th{color:var(--soft);font-weight:600}
