@@ -59,11 +59,19 @@ Apple accepts alerts for an app only from its publisher, so every setup uses one
 - **For an account on your device**, the relay stores your device's Apple push token beside a keyed hash of your email address. It does not store the address. Your app proves the address with a Google ID token, which gives no access to mail. When Gmail announces a change, the relay tells your device "there is news", and the app fetches the mail itself.
 - **For an account on a server**, the relay stores your device's push token and a hash of a key your device asked for. The server sends each alert sealed with a key only your device holds. The relay and Apple pass it on and cannot read it.
 
-A registration that is not renewed for thirty days is deleted. The app renews it each time it starts.
+The app renews its registration each time it starts. One that is not renewed for thirty days is no longer used.
 
 ## What stays on your device
 
-Drafts, your signature, your settings, the measurements under Settings > Latency and the sample inbox are kept on the device and are not sent to us.
+Your settings, the signatures you write in Minus, the measurements under Settings > Latency and the sample inbox are kept on the device and are not sent to us. Drafts are saved in Gmail as well as on the device. With an account on Minus Sync they pass through our server on the way to Gmail, and the server does not store them.
+
+## When you read your mail
+
+Pictures in a message load from the sender's servers when you open it. The sender can see that it was opened, and your IP address.
+
+Pictures of senders come from Gravatar. The app sends it a hashed form of the sender's address, and Gravatar sees your IP address. You can turn this off under Settings > Sender photos.
+
+The photo in an empty inbox comes from picsum.photos, which sees your IP address. You can turn this off in Settings too.
 
 ## The beta
 
@@ -77,6 +85,8 @@ During the beta you write to us with the email address of your Apple Account and
 | Apple | Delivering alerts; TestFlight | Push tokens; sealed alerts; crash reports you agreed to share |
 | Fly.io | Hosts Minus Sync and its database, in Frankfurt | The encrypted data described above |
 | Cloudflare | Hosts the relay; counts visits to this website | Push tokens and hashes; page views, without cookies |
+| Gravatar | Pictures of senders | A hashed form of the sender's address; your IP address |
+| picsum.photos | The photo in an empty inbox | Your IP address |
 
 We give your data to no one else, unless the law requires it.
 
@@ -87,7 +97,7 @@ Minus's use and transfer of information received from Google APIs to any other a
 ## Keeping and deleting
 
 - **On your device:** signing out of an account removes its mail and sign-in from that device. Deleting the app removes everything.
-- **On Minus Sync:** we keep your data for as long as you use the account. To have it deleted, write to us from the account's address. We delete the stored mail, the sign-in and the device tokens within 30 days; backups age out within a further 30 days.
+- **On Minus Sync:** we keep your data for as long as you use the account. To have it deleted, write to us from the account's address. We delete the stored mail, the sign-in and the device tokens within 30 days; backups age out within a further 30 days. Signing out in the app does not stop the server. To stop it, withdraw Minus's access in your Google Account or ask us to delete your data.
 - **At any time** you can withdraw Minus's access in your Google Account, under [Third-party apps and services](https://myaccount.google.com/connections). The server can then fetch nothing more.
 
 Deleting data from Minus never deletes mail from Gmail.
