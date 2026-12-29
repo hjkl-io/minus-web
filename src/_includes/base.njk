@@ -23,7 +23,9 @@
 <meta name="twitter:card" content="summary_large_image">
 {% if structured %}<script type="application/ld+json">{{ structured | json | safe }}</script>{% endif %}
 {% if collections.posts.length %}<link rel="alternate" type="application/atom+xml" title="Minus updates" href="{{ root }}feed.xml">
-{% endif %}<link rel="icon" href="{{ root }}icon.svg" type="image/svg+xml">
+{% endif %}<link rel="icon" href="{{ root }}favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="{{ root }}icon-96.png" type="image/png" sizes="96x96">
+<link rel="icon" href="{{ root }}icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="{{ root }}touch-icon.png">
 <link rel="preload" href="{{ root }}fonts/figtree.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{{ root }}style.css">
@@ -31,7 +33,7 @@
 <body>
 <header class="wrap">
   <a class="logo" href="{{ top }}"><i></i>Minus</a>
-  <nav aria-label="Main"><a href="{{ here }}#keys">Keys</a><a href="{{ here }}#storage">Storage</a><a href="{{ here }}#today">What works</a>{% if collections.posts.length %}<a href="{{ here }}blog/">Blog</a>{% endif %}</nav>
+  <nav aria-label="Main"><a href="{{ here }}#keys">Keys</a><a href="{{ here }}#storage">Storage</a><a href="{{ here }}#features">Features</a>{% if collections.posts.length %}<a href="{{ here }}blog/">Blog</a>{% endif %}</nav>
 </header>
 
 {{ content | safe }}
