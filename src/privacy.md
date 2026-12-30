@@ -69,7 +69,7 @@ Your settings, the signatures you write in Minus, the measurements under Setting
 
 Pictures in a message load from the sender's servers when you open it. The sender can see that it was opened, and your IP address.
 
-Pictures of senders come from Gravatar. The app sends it a hashed form of the sender's address, and Gravatar sees your IP address. You can turn this off under Settings > Sender photos.
+Pictures of people in your mail come from Gravatar: those who wrote to you, those you write to, and those suggested while you type an address. The app sends it a hashed form of the person's address, and Gravatar sees your IP address. You can turn this off under Settings > Sender photos.
 
 The photo in an empty inbox comes from picsum.photos, which sees your IP address. You can turn this off in Settings too.
 
@@ -85,7 +85,7 @@ During the beta you write to us with the email address of your Apple Account and
 | Apple | Delivering alerts; TestFlight | Push tokens; sealed alerts; crash reports you agreed to share |
 | Fly.io | Hosts Minus Sync and its database, in Frankfurt | The encrypted data described above |
 | Cloudflare | Hosts the relay; counts visits to this website | Push tokens and hashes; page views, without cookies |
-| Gravatar | Pictures of senders | A hashed form of the sender's address; your IP address |
+| Gravatar | Pictures of people in your mail | A hashed form of the person's address; your IP address |
 | picsum.photos | The photo in an empty inbox | Your IP address |
 
 We give your data to no one else, unless the law requires it.
