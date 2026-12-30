@@ -3,7 +3,7 @@ title: Privacy policy
 description: What Minus does with your mail and your Google sign-in, where each is kept, and who else takes part.
 ---
 
-<p class="date">In force from 29 December 2026</p>
+<p class="date">In force from 30 December 2026</p>
 
 Minus is a mail app for Gmail on iPhone, iPad and Mac. It is published by Reza Muhammad, who makes the apps at [hjkl.io](https://hjkl.io). "We" in this policy means the publisher.
 
@@ -97,7 +97,8 @@ Minus's use and transfer of information received from Google APIs to any other a
 ## Keeping and deleting
 
 - **On your device:** signing out of an account removes its mail and sign-in from that device. Deleting the app removes everything.
-- **On Minus Sync:** we keep your data for as long as you use the account. To have it deleted, write to us from the account's address. We delete the stored mail, the sign-in and the device tokens within 30 days; backups age out within a further 30 days. Signing out in the app does not stop the server. To stop it, withdraw Minus's access in your Google Account or ask us to delete your data.
+- **On Minus Sync:** we keep your data for as long as you use the account. You can delete it yourself: in Settings, open the account and choose "Delete this account from Minus". The server erases the stored mail, the sign-in and the device tokens at once, and gives its permission back to Google. Backups age out within 30 days. If you cannot use the app, write to us from the account's address and we do the same within 30 days. Signing out in the app does not stop the server. To stop it, delete the account or withdraw Minus's access in your Google Account.
+- **Deleting an account in the app** works for every setup. For an account kept on your device it erases the mail on that device, removes the device from the relay, and gives Minus's permission back to Google.
 - **At any time** you can withdraw Minus's access in your Google Account, under [Third-party apps and services](https://myaccount.google.com/connections). The server can then fetch nothing more.
 
 Deleting data from Minus never deletes mail from Gmail.
