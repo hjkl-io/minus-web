@@ -82,7 +82,7 @@ section[id]{padding-block:clamp(64px,8vw,112px)}
 .more{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 32px}.more li{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
 
 #mac,#phone{padding-top:0}
-.windows{display:grid;grid-template-columns:1097fr 458fr;gap:32px;margin-top:40px}
+.windows{display:grid;grid-template-columns:1121fr 492fr;gap:32px;margin-top:40px}
 .windows img{display:block;width:100%;height:auto;filter:drop-shadow(0 0 1px rgb(0 0 0/.35)) drop-shadow(0 16px 24px rgb(10 25 60/.2))}
 .shots{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;margin-top:40px}
 figure{margin:0}.shots img{display:block;width:100%;height:auto;border-radius:22px;border:1px solid var(--line);box-shadow:0 18px 40px -24px rgb(10 25 60/.35)}
