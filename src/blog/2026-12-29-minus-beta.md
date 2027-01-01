@@ -15,3 +15,5 @@ Never send a password.
 ## The source code
 
 Minus will be open source. The code needs a little cleanup first, and then it will be made public.
+
+**Update, January 2027:** [the code is public now](open-source).

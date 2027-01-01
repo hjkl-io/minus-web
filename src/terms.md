@@ -37,7 +37,7 @@ We run them with care but promise no uptime. We may limit, change or stop them. 
 
 ## The software
 
-The apps are licensed to you for your own use, under Apple's standard licence for apps. The source code is to be published under the MIT licence; once it is, that licence governs the code.
+The apps are licensed to you for your own use, under Apple's standard licence for apps. The [source code](https://github.com/hjkl-io/minus) is published under the MIT licence, and that licence governs the code.
 
 ## No warranty
 

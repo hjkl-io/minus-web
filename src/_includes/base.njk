@@ -38,7 +38,7 @@
 
 {{ content | safe }}
 <footer>
-  <div class="wrap"><a class="logo" href="{{ top }}"><i></i>Minus</a><p>From the maker of the apps at <a href="https://hjkl.io">hjkl.io</a>. <a href="{{ root }}privacy">Privacy</a> · <a href="{{ root }}terms">Terms</a></p></div>
+  <div class="wrap"><a class="logo" href="{{ top }}"><i></i>Minus</a><p>From the maker of the apps at <a href="https://hjkl.io">hjkl.io</a>. <a href="https://github.com/hjkl-io/minus">Source code</a> · <a href="{{ root }}privacy">Privacy</a> · <a href="{{ root }}terms">Terms</a></p></div>
 </footer>
 {% for file in scripts %}<script src="{{ root }}{{ file | fresh }}"></script>
 {% endfor %}
