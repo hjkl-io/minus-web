@@ -125,7 +125,7 @@ function closeMenu() {
 const does = {
   j: () => move(1), k: () => move(-1),
   e: () => leave(targets(), 'Archived'),
-  h: (ids = targets()) => ids.length && ask('Snooze until', ['In 3 hours', 'Tomorrow morning', 'Saturday morning', 'Monday morning'], () => leave(ids, 'Snoozed')),
+  h: (ids = targets()) => ids.length && ask('Snooze until', ['In 3 hours', 'Tomorrow morning', 'Next week'], () => leave(ids, 'Snoozed')),
   s: () => { const t = targets(); const on = t.some(i => !all[i].star); t.forEach(i => all[i].star = on); picked.clear(); draw(); drawPane(); },
   u: () => { const t = targets(); const on = t.some(i => !all[i].fresh); t.forEach(i => all[i].fresh = on); picked.clear(); draw(); },
   l: () => {
